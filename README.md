@@ -58,3 +58,12 @@ Basi Kavyasree
 ## License
 
 MIT License
+flowchart TD
+    A[Upload Invoice PDF / Image] --> B[Text Extraction]
+    B --> C[Invoice Data Extraction]
+    C --> D[GSTIN, Date, Invoice Number, Amount]
+    D --> E[Duplicate Detection]
+    E --> F[Rule-Based Risk Screening]
+    F --> G[Risk Classification]
+    G --> H[Dashboard and Results]
+    H --> I[CSV Report Export]
