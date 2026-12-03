@@ -1,0 +1,18 @@
+SAMPLE TAX INVOICE
+DEMO DOCUMENT – NOT A REAL TAX INVOICE
+
+Vendor: BluePeak Stationery
+Invoice Number: BP-2026-014
+Invoice Date: 03/12/2026
+GSTIN: 29FGHIJ5678K1Z2
+
+Description: Office Stationery Supplies
+
+Subtotal: Rs. 8200.00
+CGST: Rs. 738.00
+SGST: Rs. 738.00
+
+Grand Total: Rs. 9676.00
+
+Email: accounts@example.test
+Phone: 9123456789
