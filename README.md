@@ -67,3 +67,34 @@ flowchart TD
     F --> G[Risk Classification]
     G --> H[Dashboard and Results]
     H --> I[CSV Report Export]
+    Project Demo
+
+Invoice Intelligence AI provides a prototype workflow for invoice document processing.
+
+Key Features
+
+- PDF and image invoice upload
+- Invoice field extraction
+- Duplicate invoice screening
+- Rule-based risk analysis
+- Invoice analytics dashboard
+- Excel and CSV report generation
+
+Dashboard Preview
+
+"Invoice Intelligence AI Dashboard" (invoice-dashboard.png)
+
+Technology Stack
+
+- Python
+- Gradio
+- Pandas
+- PyMuPDF
+- Tesseract OCR
+- Plotly
+
+Project Status
+
+Prototype – Continuous development and testing.
+
+Developed by: Basi Kavyasree
