@@ -98,3 +98,12 @@ Project Status
 Prototype – Continuous development and testing.
 
 Developed by: Basi Kavyasree
+Public URL: https://89506b88b5c856af7a.gradio.live
+## Live Demo
+
+The Invoice Intelligence AI prototype includes an interactive Gradio dashboard for invoice upload, data extraction, duplicate screening, and rule-based risk analysis.
+
+**Demo Status:** Temporary Gradio link
+
+Note: The demo link is available only while the Google Colab runtime is active.
+
