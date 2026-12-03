@@ -1,1 +1,60 @@
-# Invoice-Intelligence-AI
+
+# INVOICE INTELLIGENCE AI
+
+### Enterprise Invoice Processing & Risk Screening Platform
+
+An invoice intelligence prototype built using Python, Google Colab,
+Gradio, Pandas and PyMuPDF.
+
+## Features
+
+- Multiple PDF and image invoice uploads
+- Invoice field extraction
+- GSTIN pattern detection
+- Invoice number and date extraction
+- Possible duplicate invoice screening
+- Rule-based invoice risk scoring
+- Interactive Gradio interface
+- CSV audit report export
+
+## Technology Stack
+
+- Python
+- Pandas
+- Gradio
+- PyMuPDF
+- Tesseract OCR
+- Pillow
+
+## Workflow
+
+1. Upload invoices.
+2. Extract invoice text.
+3. Identify important invoice fields.
+4. Screen possible duplicates.
+5. Calculate basic risk indicators.
+6. Export analysis results.
+
+## Important Limitations
+
+This is a portfolio demonstration prototype.
+Risk scores are rule-based indicators, not proof of fraud.
+GSTIN pattern detection does not verify GST registration.
+Human review is required before business decisions.
+
+## Future Enhancements
+
+- Machine learning-based document classification
+- Persistent invoice database
+- Advanced OCR
+- GST portal integration
+- Vendor analytics
+- Approval workflow
+
+## Author
+
+Basi Kavyasree
+
+## License
+
+MIT License
